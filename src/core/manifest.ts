@@ -20,7 +20,7 @@ const EPISODE_VIDEOS: VideoMeta[] = EPISODES.flatMap((e) =>
       id,
       title: `${e.spec.series} ${episodeNumber(e.spec, variant)}: ${variant === "long" ? e.spec.titleLong ?? e.spec.title : e.spec.title}`,
       durationSec: layout().duration,
-      formats: ["vertical", "vertical4k"], // series scenes are composed for vertical; horizontal needs its own layout
+      formats: ["vertical", "vertical4k", "horizontal"],
       narrationJson: `${e.dir}/narration.${variant}.json`,
       narration: async () => ({ voice: e.spec.voice, lines: narrationLines(e.spec, variant) }),
       soundtrack: async (ctx) => (await import("../series/soundtrack")).buildEpisodeSoundtrack(layout(), ctx),

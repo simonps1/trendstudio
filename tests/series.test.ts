@@ -29,13 +29,16 @@ describe.each(EPISODES.map((e) => [e.spec.id, e] as const))("episode %s", (_id, 
   });
   it("short cut fits Shorts (<60 s); long cut qualifies as 1 min+ (>61 s)", () => {
     const d = (v: Variant) => layoutEpisode(e.spec, v, e.tracks[v].lines.length ? e.tracks[v] : null).duration;
-    expect(d("short")).toBeLessThan(59);
-    expect(d("short")).toBeGreaterThan(20);
+    if (cuts.includes("short")) {
+      expect(d("short")).toBeLessThan(59);
+      expect(d("short")).toBeGreaterThan(20);
+    }
     if (cuts.includes("long")) expect(d("long")).toBeGreaterThan(61);
   });
   it("falls back to estimates when the voice track is stale", () => {
-    const stale = { ...e.tracks.short, lines: e.tracks.short.lines.map((l) => ({ ...l, text: l.text + " changed" })) };
-    expect(layoutEpisode(e.spec, "short", stale).voiced).toBe(false);
+    const v = cuts[0];
+    const stale = { ...e.tracks[v], lines: e.tracks[v].lines.map((l) => ({ ...l, text: l.text + " changed" })) };
+    expect(layoutEpisode(e.spec, v, stale).voiced).toBe(false);
   });
   it("is registered in the manifest with a chained narration script", () => {
     for (const v of cuts) {

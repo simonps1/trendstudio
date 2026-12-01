@@ -93,7 +93,8 @@ export const EpisodeVideo: React.FC<{ spec: EpisodeSpec; variant: Variant; track
   const background = useCallback((d: DrawContext) => drawBackground(d, layout), [layout]);
   const overlay = useCallback((d: DrawContext) => drawOverlay(d, layout), [layout]);
   const place = useCallback((t: number, w: number, h: number, u: number) => placeBodies(layout, t, w, h, u), [layout]);
-  const t = useCurrentFrame() / useVideoConfig().fps;
+  const cfg = useVideoConfig(), wide = cfg.width > cfg.height;
+  const t = useCurrentFrame() / cfg.fps;
   // seconds since the latest cut (the opening frame is not one)
   const since = Math.min(...layout.beats.filter((b) => b.start > 0.05 && b.start <= t + 1e-6).map((b) => t - b.start), 9);
   const hit = 1 - ease.outExpo(clamp(since / 0.4));
@@ -110,7 +111,7 @@ export const EpisodeVideo: React.FC<{ spec: EpisodeSpec; variant: Variant; track
       <AbsoluteFill style={{ opacity: hit * hit * 0.16, background: "#dff1ff", mixBlendMode: "screen" }} />
       {spec.hideTag?.includes(variant) ? null : <SeriesTag spec={spec} duration={layout.duration} />}
       <FollowTag spec={spec} ask={variant === "long" ? spec.askLong ?? spec.ask : spec.ask} duration={layout.duration} high={layout.beats[layout.beats.length - 1].beat.visual.type === "body"} />
-      <KaraokeCaptions words={captionWords} emphasis={spec.emphasis ?? []} y={0.215} oneLine />
+      <KaraokeCaptions words={captionWords} emphasis={spec.emphasis ?? []} y={wide ? 0.885 : 0.215} oneLine />
       <FilmFinish />
       <Audio src={staticFile(`audio/${videoId}.wav`)} />
     </AbsoluteFill>
