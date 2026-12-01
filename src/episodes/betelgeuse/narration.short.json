@@ -1,0 +1,462 @@
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "This star is going to explode, and it will be visible in broad daylight.",
+      "file": "public/voice/betelgeuse/hook.1d775620a312.wav",
+      "start": 0.25,
+      "duration": 3.795,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "This",
+          "start": 0.25,
+          "end": 0.35
+        },
+        {
+          "word": "star",
+          "start": 0.35,
+          "end": 0.59
+        },
+        {
+          "word": "is",
+          "start": 0.59,
+          "end": 0.83
+        },
+        {
+          "word": "going",
+          "start": 0.83,
+          "end": 1.03
+        },
+        {
+          "word": "to",
+          "start": 1.03,
+          "end": 1.21
+        },
+        {
+          "word": "explode,",
+          "start": 1.21,
+          "end": 1.51
+        },
+        {
+          "word": "and",
+          "start": 2.15,
+          "end": 2.23
+        },
+        {
+          "word": "it",
+          "start": 2.23,
+          "end": 2.31
+        },
+        {
+          "word": "will",
+          "start": 2.31,
+          "end": 2.41
+        },
+        {
+          "word": "be",
+          "start": 2.41,
+          "end": 2.53
+        },
+        {
+          "word": "visible",
+          "start": 2.53,
+          "end": 2.81
+        },
+        {
+          "word": "in",
+          "start": 2.81,
+          "end": 3.17
+        },
+        {
+          "word": "broad",
+          "start": 3.17,
+          "end": 3.39
+        },
+        {
+          "word": "daylight.",
+          "start": 3.39,
+          "end": 3.71
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": "It is Betelgeuse, the red shoulder of Orion.",
+      "file": "public/voice/betelgeuse/name.eabc26e3ca9c.wav",
+      "start": 4.445,
+      "duration": 4.057,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.445,
+          "end": 4.605
+        },
+        {
+          "word": "is",
+          "start": 4.605,
+          "end": 4.865
+        },
+        {
+          "word": "Betelgeuse,",
+          "start": 5.605,
+          "end": 5.805
+        },
+        {
+          "word": "the",
+          "start": 6.345,
+          "end": 6.645
+        },
+        {
+          "word": "red",
+          "start": 6.645,
+          "end": 6.805
+        },
+        {
+          "word": "shoulder",
+          "start": 6.805,
+          "end": 7.205
+        },
+        {
+          "word": "of",
+          "start": 7.205,
+          "end": 7.685
+        },
+        {
+          "word": "Orion.",
+          "start": 7.685,
+          "end": 8.045
+        }
+      ]
+    },
+    {
+      "id": "mars",
+      "text": "Put it where our Sun is, and it would swallow Mars.",
+      "file": "public/voice/betelgeuse/mars.ef26b5fd8931.wav",
+      "start": 8.901,
+      "duration": 3.011,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Put",
+          "start": 8.901,
+          "end": 9.021
+        },
+        {
+          "word": "it",
+          "start": 9.021,
+          "end": 9.101
+        },
+        {
+          "word": "where",
+          "start": 9.101,
+          "end": 9.241
+        },
+        {
+          "word": "our",
+          "start": 9.241,
+          "end": 9.421
+        },
+        {
+          "word": "Sun",
+          "start": 9.421,
+          "end": 9.601
+        },
+        {
+          "word": "is,",
+          "start": 9.601,
+          "end": 9.921
+        },
+        {
+          "word": "and",
+          "start": 9.921,
+          "end": 10.461
+        },
+        {
+          "word": "it",
+          "start": 10.461,
+          "end": 10.661
+        },
+        {
+          "word": "would",
+          "start": 10.661,
+          "end": 10.821
+        },
+        {
+          "word": "swallow",
+          "start": 10.821,
+          "end": 11.101
+        },
+        {
+          "word": "Mars.",
+          "start": 11.101,
+          "end": 11.561
+        }
+      ]
+    },
+    {
+      "id": "bright",
+      "text": "When it blows, it will shine about as bright as the half Moon, for months.",
+      "file": "public/voice/betelgeuse/bright.08e13d5312d4.wav",
+      "start": 12.313,
+      "duration": 3.977,
+      "speed": 1,
+      "words": [
+        {
+          "word": "When",
+          "start": 12.313,
+          "end": 12.453
+        },
+        {
+          "word": "it",
+          "start": 12.453,
+          "end": 12.553
+        },
+        {
+          "word": "blows,",
+          "start": 12.553,
+          "end": 12.793
+        },
+        {
+          "word": "it",
+          "start": 13.253,
+          "end": 13.333
+        },
+        {
+          "word": "will",
+          "start": 13.333,
+          "end": 13.433
+        },
+        {
+          "word": "shine",
+          "start": 13.433,
+          "end": 13.633
+        },
+        {
+          "word": "about",
+          "start": 13.633,
+          "end": 13.933
+        },
+        {
+          "word": "as",
+          "start": 13.933,
+          "end": 14.093
+        },
+        {
+          "word": "bright",
+          "start": 14.093,
+          "end": 14.273
+        },
+        {
+          "word": "as",
+          "start": 14.273,
+          "end": 14.473
+        },
+        {
+          "word": "the",
+          "start": 14.473,
+          "end": 14.613
+        },
+        {
+          "word": "half",
+          "start": 14.613,
+          "end": 14.793
+        },
+        {
+          "word": "Moon,",
+          "start": 14.793,
+          "end": 15.113
+        },
+        {
+          "word": "for",
+          "start": 15.113,
+          "end": 15.653
+        },
+        {
+          "word": "months.",
+          "start": 15.653,
+          "end": 15.913
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "text": "Astronomers expect it within a hundred thousand years. For a star, that is any moment now.",
+      "file": "public/voice/betelgeuse/when.4a3b1e33dc7a.wav",
+      "start": 16.69,
+      "duration": 5.727,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Astronomers",
+          "start": 16.69,
+          "end": 17.27
+        },
+        {
+          "word": "expect",
+          "start": 17.27,
+          "end": 17.69
+        },
+        {
+          "word": "it",
+          "start": 17.69,
+          "end": 17.95
+        },
+        {
+          "word": "within",
+          "start": 17.95,
+          "end": 18.13
+        },
+        {
+          "word": "a",
+          "start": 18.13,
+          "end": 18.18
+        },
+        {
+          "word": "hundred",
+          "start": 18.13,
+          "end": 18.53
+        },
+        {
+          "word": "thousand",
+          "start": 18.53,
+          "end": 19.03
+        },
+        {
+          "word": "years.",
+          "start": 19.03,
+          "end": 19.39
+        },
+        {
+          "word": "For",
+          "start": 20.11,
+          "end": 20.19
+        },
+        {
+          "word": "a",
+          "start": 20.19,
+          "end": 20.33
+        },
+        {
+          "word": "star,",
+          "start": 20.33,
+          "end": 20.63
+        },
+        {
+          "word": "that",
+          "start": 21.07,
+          "end": 21.19
+        },
+        {
+          "word": "is",
+          "start": 21.19,
+          "end": 21.29
+        },
+        {
+          "word": "any",
+          "start": 21.29,
+          "end": 21.49
+        },
+        {
+          "word": "moment",
+          "start": 21.49,
+          "end": 21.87
+        },
+        {
+          "word": "now.",
+          "start": 21.87,
+          "end": 22.17
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "And at five hundred and fifty light-years away, we get the show without the danger.",
+      "file": "public/voice/betelgeuse/end.6c4bec1fa06c.wav",
+      "start": 22.817,
+      "duration": 4.25,
+      "speed": 1,
+      "words": [
+        {
+          "word": "And",
+          "start": 22.817,
+          "end": 23.097
+        },
+        {
+          "word": "at",
+          "start": 23.097,
+          "end": 23.277
+        },
+        {
+          "word": "five",
+          "start": 23.277,
+          "end": 23.327
+        },
+        {
+          "word": "hundred",
+          "start": 23.277,
+          "end": 23.327
+        },
+        {
+          "word": "and",
+          "start": 23.277,
+          "end": 23.557
+        },
+        {
+          "word": "fifty",
+          "start": 23.557,
+          "end": 24.397
+        },
+        {
+          "word": "light-years",
+          "start": 24.397,
+          "end": 24.577
+        },
+        {
+          "word": "away,",
+          "start": 24.577,
+          "end": 24.917
+        },
+        {
+          "word": "we",
+          "start": 25.297,
+          "end": 25.437
+        },
+        {
+          "word": "get",
+          "start": 25.437,
+          "end": 25.597
+        },
+        {
+          "word": "the",
+          "start": 25.597,
+          "end": 25.717
+        },
+        {
+          "word": "show",
+          "start": 25.717,
+          "end": 25.917
+        },
+        {
+          "word": "without",
+          "start": 25.917,
+          "end": 26.177
+        },
+        {
+          "word": "the",
+          "start": 26.177,
+          "end": 26.417
+        },
+        {
+          "word": "danger.",
+          "start": 26.417,
+          "end": 26.717
+        }
+      ]
+    }
+  ]
+}
