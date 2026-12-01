@@ -113,7 +113,7 @@ function holdPose(k: number) {
     { s: 1, x: 0, y: 0, grow: 0.07, slide: 0 },          // centred, slow push-in
     { s: 1.34, x: 0.17, y: 0.05, grow: 0.05, slide: -0.03 }, // close pass on the right, drifting across
     { s: 0.66, x: -0.07, y: -0.01, grow: 0.12, slide: 0.04 }, // pulled well back, more sky
-    { s: 1.46, x: -0.13, y: -0.07, grow: 0.04, slide: 0.03 }, // tight, high on the left
+    { s: 1.3, x: 0.1, y: 0.07, grow: 0.04, slide: 0.03 },  // tight, low on the right (clear of the nameplate)
     { s: 0.86, x: 0.09, y: 0.03, grow: 0.08, slide: -0.06 },  // off-centre, drifting back
     { s: 1.18, x: 0, y: 0.1, grow: 0.06, slide: 0 },          // low and close
   ];
