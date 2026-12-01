@@ -251,7 +251,7 @@ export function drawOverlay(d: DrawContext, layout: EpisodeLayout) {
   if (fx.zoom > 0.02) {
     // an ellipse hugging the caption, feathered to nothing in every direction, so it never reads as a bar
     const sa = 0.5 * clamp(fx.zoom * 2.2), rx = w * 0.56, ry = h * 0.085;
-    ctx.save(); ctx.translate(w / 2, h * (h > w ? 0.215 : 0.885)); ctx.scale(1, ry / rx);
+    ctx.save(); ctx.translate(w / 2, h * (h > w ? 0.215 : 0.93)); ctx.scale(1, ry / rx);
     const band = ctx.createRadialGradient(0, 0, 0, 0, 0, rx);
     band.addColorStop(0, `rgba(3,4,11,${sa})`); band.addColorStop(0.45, `rgba(3,4,11,${sa * 0.8})`);
     band.addColorStop(0.8, `rgba(3,4,11,${sa * 0.25})`); band.addColorStop(1, "rgba(3,4,11,0)");
