@@ -1,1 +1,1137 @@
-{"voice":"chatterbox:calm","model":"resemble-ai/chatterbox","alignment":"whisper","lines":[]}
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook-l",
+      "text": "In twenty nineteen, one of the brightest stars in the sky started to fade.",
+      "file": "public/voice/betelgeuse-long/hook-l.91ce59afc2f0.wav",
+      "start": 0.25,
+      "duration": 3.348,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "In",
+          "start": 0.25,
+          "end": 0.33
+        },
+        {
+          "word": "twenty",
+          "start": 0.33,
+          "end": 0.38
+        },
+        {
+          "word": "nineteen,",
+          "start": 0.33,
+          "end": 0.69
+        },
+        {
+          "word": "one",
+          "start": 0.83,
+          "end": 1.43
+        },
+        {
+          "word": "of",
+          "start": 1.43,
+          "end": 1.51
+        },
+        {
+          "word": "the",
+          "start": 1.51,
+          "end": 1.61
+        },
+        {
+          "word": "brightest",
+          "start": 1.61,
+          "end": 1.85
+        },
+        {
+          "word": "stars",
+          "start": 1.85,
+          "end": 2.13
+        },
+        {
+          "word": "in",
+          "start": 2.13,
+          "end": 2.33
+        },
+        {
+          "word": "the",
+          "start": 2.33,
+          "end": 2.41
+        },
+        {
+          "word": "sky",
+          "start": 2.41,
+          "end": 2.63
+        },
+        {
+          "word": "started",
+          "start": 2.63,
+          "end": 3.05
+        },
+        {
+          "word": "to",
+          "start": 3.05,
+          "end": 3.15
+        },
+        {
+          "word": "fade.",
+          "start": 3.15,
+          "end": 3.41
+        }
+      ]
+    },
+    {
+      "id": "dim",
+      "text": "Within months, Betelgeuse had lost nearly two thirds of its brightness.",
+      "file": "public/voice/betelgeuse-long/dim.d9b7e42ce5fe.wav",
+      "start": 3.998,
+      "duration": 4.25,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Within",
+          "start": 3.998,
+          "end": 4.238
+        },
+        {
+          "word": "months,",
+          "start": 4.238,
+          "end": 4.618
+        },
+        {
+          "word": "Betelgeuse",
+          "start": 4.978,
+          "end": 5.678
+        },
+        {
+          "word": "had",
+          "start": 5.678,
+          "end": 5.798
+        },
+        {
+          "word": "lost",
+          "start": 5.798,
+          "end": 5.978
+        },
+        {
+          "word": "nearly",
+          "start": 5.978,
+          "end": 6.338
+        },
+        {
+          "word": "two",
+          "start": 6.338,
+          "end": 6.698
+        },
+        {
+          "word": "thirds",
+          "start": 6.698,
+          "end": 7.038
+        },
+        {
+          "word": "of",
+          "start": 7.038,
+          "end": 7.338
+        },
+        {
+          "word": "its",
+          "start": 7.338,
+          "end": 7.458
+        },
+        {
+          "word": "brightness.",
+          "start": 7.458,
+          "end": 7.738
+        }
+      ]
+    },
+    {
+      "id": "wonder",
+      "text": "Some astronomers wondered whether it was about to explode.",
+      "file": "public/voice/betelgeuse-long/wonder.2477e1c609c7.wav",
+      "start": 8.648,
+      "duration": 2.659,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Some",
+          "start": 8.648,
+          "end": 8.808
+        },
+        {
+          "word": "astronomers",
+          "start": 8.808,
+          "end": 8.988
+        },
+        {
+          "word": "wondered",
+          "start": 8.988,
+          "end": 9.588
+        },
+        {
+          "word": "whether",
+          "start": 9.588,
+          "end": 9.948
+        },
+        {
+          "word": "it",
+          "start": 9.948,
+          "end": 10.068
+        },
+        {
+          "word": "was",
+          "start": 10.068,
+          "end": 10.168
+        },
+        {
+          "word": "about",
+          "start": 10.168,
+          "end": 10.408
+        },
+        {
+          "word": "to",
+          "start": 10.408,
+          "end": 10.568
+        },
+        {
+          "word": "explode.",
+          "start": 10.568,
+          "end": 10.988
+        }
+      ]
+    },
+    {
+      "id": "dust",
+      "text": "It wasn't. Hubble showed that the star had thrown off a huge cloud of gas, which cooled into dust and hid it.",
+      "file": "public/voice/betelgeuse-long/dust.ba05fce90e8d.wav",
+      "start": 11.707,
+      "duration": 5.75,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 11.707,
+          "end": 11.787
+        },
+        {
+          "word": "wasn't.",
+          "start": 11.787,
+          "end": 12.347
+        },
+        {
+          "word": "Hubble",
+          "start": 12.607,
+          "end": 12.827
+        },
+        {
+          "word": "showed",
+          "start": 12.827,
+          "end": 13.167
+        },
+        {
+          "word": "that",
+          "start": 13.167,
+          "end": 13.327
+        },
+        {
+          "word": "the",
+          "start": 13.327,
+          "end": 13.427
+        },
+        {
+          "word": "star",
+          "start": 13.427,
+          "end": 13.647
+        },
+        {
+          "word": "had",
+          "start": 13.647,
+          "end": 13.807
+        },
+        {
+          "word": "thrown",
+          "start": 13.807,
+          "end": 13.987
+        },
+        {
+          "word": "off",
+          "start": 13.987,
+          "end": 14.247
+        },
+        {
+          "word": "a",
+          "start": 14.247,
+          "end": 14.347
+        },
+        {
+          "word": "huge",
+          "start": 14.347,
+          "end": 14.607
+        },
+        {
+          "word": "cloud",
+          "start": 14.607,
+          "end": 14.867
+        },
+        {
+          "word": "of",
+          "start": 14.867,
+          "end": 15.047
+        },
+        {
+          "word": "gas,",
+          "start": 15.047,
+          "end": 15.327
+        },
+        {
+          "word": "which",
+          "start": 15.707,
+          "end": 15.787
+        },
+        {
+          "word": "cooled",
+          "start": 15.787,
+          "end": 16.087
+        },
+        {
+          "word": "into",
+          "start": 16.087,
+          "end": 16.307
+        },
+        {
+          "word": "dust",
+          "start": 16.307,
+          "end": 16.627
+        },
+        {
+          "word": "and",
+          "start": 16.627,
+          "end": 16.887
+        },
+        {
+          "word": "hid",
+          "start": 16.887,
+          "end": 17.107
+        },
+        {
+          "word": "it.",
+          "start": 17.107,
+          "end": 17.267
+        }
+      ]
+    },
+    {
+      "id": "dying",
+      "text": "But the explosion is coming. Betelgeuse is only about ten million years old, and it is already dying.",
+      "file": "public/voice/betelgeuse-long/dying.57be54bbc5eb.wav",
+      "start": 17.857,
+      "duration": 5.943,
+      "speed": 1,
+      "words": [
+        {
+          "word": "But",
+          "start": 17.857,
+          "end": 17.937
+        },
+        {
+          "word": "the",
+          "start": 17.937,
+          "end": 18.037
+        },
+        {
+          "word": "explosion",
+          "start": 18.037,
+          "end": 18.477
+        },
+        {
+          "word": "is",
+          "start": 18.477,
+          "end": 18.697
+        },
+        {
+          "word": "coming.",
+          "start": 18.697,
+          "end": 19.017
+        },
+        {
+          "word": "Betelgeuse",
+          "start": 19.677,
+          "end": 20.077
+        },
+        {
+          "word": "is",
+          "start": 20.077,
+          "end": 20.297
+        },
+        {
+          "word": "only",
+          "start": 20.297,
+          "end": 20.557
+        },
+        {
+          "word": "about",
+          "start": 20.557,
+          "end": 20.757
+        },
+        {
+          "word": "ten",
+          "start": 20.757,
+          "end": 21.077
+        },
+        {
+          "word": "million",
+          "start": 21.077,
+          "end": 21.277
+        },
+        {
+          "word": "years",
+          "start": 21.277,
+          "end": 21.617
+        },
+        {
+          "word": "old,",
+          "start": 21.617,
+          "end": 21.957
+        },
+        {
+          "word": "and",
+          "start": 21.957,
+          "end": 22.357
+        },
+        {
+          "word": "it",
+          "start": 22.357,
+          "end": 22.657
+        },
+        {
+          "word": "is",
+          "start": 22.657,
+          "end": 22.777
+        },
+        {
+          "word": "already",
+          "start": 22.777,
+          "end": 23.077
+        },
+        {
+          "word": "dying.",
+          "start": 23.077,
+          "end": 23.557
+        }
+      ]
+    },
+    {
+      "id": "size-l",
+      "text": "It is about seven hundred times wider than our Sun.",
+      "file": "public/voice/betelgeuse-long/size-l.c75b0bfc6afa.wav",
+      "start": 24.2,
+      "duration": 2.602,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 24.2,
+          "end": 24.3
+        },
+        {
+          "word": "is",
+          "start": 24.3,
+          "end": 24.42
+        },
+        {
+          "word": "about",
+          "start": 24.42,
+          "end": 24.6
+        },
+        {
+          "word": "seven",
+          "start": 24.6,
+          "end": 24.65
+        },
+        {
+          "word": "hundred",
+          "start": 24.6,
+          "end": 25
+        },
+        {
+          "word": "times",
+          "start": 25,
+          "end": 25.56
+        },
+        {
+          "word": "wider",
+          "start": 25.56,
+          "end": 25.8
+        },
+        {
+          "word": "than",
+          "start": 25.8,
+          "end": 26.16
+        },
+        {
+          "word": "our",
+          "start": 26.16,
+          "end": 26.32
+        },
+        {
+          "word": "Sun.",
+          "start": 26.32,
+          "end": 26.56
+        }
+      ]
+    },
+    {
+      "id": "mars-l",
+      "text": "In place of the Sun, it would swallow Mercury, Venus, Earth and Mars.",
+      "file": "public/voice/betelgeuse-long/mars-l.b6bb385b626e.wav",
+      "start": 27.203,
+      "duration": 4.875,
+      "speed": 1,
+      "words": [
+        {
+          "word": "In",
+          "start": 27.203,
+          "end": 27.303
+        },
+        {
+          "word": "place",
+          "start": 27.303,
+          "end": 27.483
+        },
+        {
+          "word": "of",
+          "start": 27.483,
+          "end": 27.683
+        },
+        {
+          "word": "the",
+          "start": 27.683,
+          "end": 27.823
+        },
+        {
+          "word": "Sun,",
+          "start": 27.823,
+          "end": 28.123
+        },
+        {
+          "word": "it",
+          "start": 28.663,
+          "end": 28.823
+        },
+        {
+          "word": "would",
+          "start": 28.823,
+          "end": 28.963
+        },
+        {
+          "word": "swallow",
+          "start": 28.963,
+          "end": 29.263
+        },
+        {
+          "word": "Mercury,",
+          "start": 29.263,
+          "end": 29.783
+        },
+        {
+          "word": "Venus,",
+          "start": 30.443,
+          "end": 30.493
+        },
+        {
+          "word": "Earth",
+          "start": 30.803,
+          "end": 31.063
+        },
+        {
+          "word": "and",
+          "start": 31.063,
+          "end": 31.383
+        },
+        {
+          "word": "Mars.",
+          "start": 31.383,
+          "end": 31.683
+        }
+      ]
+    },
+    {
+      "id": "when-l",
+      "text": "Astronomers expect it to explode within about a hundred thousand years.",
+      "file": "public/voice/betelgeuse-long/when-l.1a8175804fe2.wav",
+      "start": 32.478,
+      "duration": 3.659,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Astronomers",
+          "start": 32.478,
+          "end": 32.938
+        },
+        {
+          "word": "expect",
+          "start": 32.938,
+          "end": 33.258
+        },
+        {
+          "word": "it",
+          "start": 33.258,
+          "end": 33.478
+        },
+        {
+          "word": "to",
+          "start": 33.478,
+          "end": 33.598
+        },
+        {
+          "word": "explode",
+          "start": 33.598,
+          "end": 33.938
+        },
+        {
+          "word": "within",
+          "start": 33.938,
+          "end": 34.338
+        },
+        {
+          "word": "about",
+          "start": 34.338,
+          "end": 34.618
+        },
+        {
+          "word": "a",
+          "start": 34.618,
+          "end": 34.668
+        },
+        {
+          "word": "hundred",
+          "start": 34.618,
+          "end": 34.958
+        },
+        {
+          "word": "thousand",
+          "start": 34.958,
+          "end": 35.398
+        },
+        {
+          "word": "years.",
+          "start": 35.398,
+          "end": 35.778
+        }
+      ]
+    },
+    {
+      "id": "bright-l",
+      "text": "When it does, it will shine about as bright as the half Moon.",
+      "file": "public/voice/betelgeuse-long/bright-l.6e377a4ca455.wav",
+      "start": 36.537,
+      "duration": 3.398,
+      "speed": 1,
+      "words": [
+        {
+          "word": "When",
+          "start": 36.537,
+          "end": 36.657
+        },
+        {
+          "word": "it",
+          "start": 36.657,
+          "end": 36.777
+        },
+        {
+          "word": "does,",
+          "start": 36.777,
+          "end": 37.077
+        },
+        {
+          "word": "it",
+          "start": 37.337,
+          "end": 37.437
+        },
+        {
+          "word": "will",
+          "start": 37.437,
+          "end": 37.597
+        },
+        {
+          "word": "shine",
+          "start": 37.597,
+          "end": 37.817
+        },
+        {
+          "word": "about",
+          "start": 37.817,
+          "end": 38.197
+        },
+        {
+          "word": "as",
+          "start": 38.197,
+          "end": 38.377
+        },
+        {
+          "word": "bright",
+          "start": 38.377,
+          "end": 38.637
+        },
+        {
+          "word": "as",
+          "start": 38.637,
+          "end": 38.957
+        },
+        {
+          "word": "the",
+          "start": 38.957,
+          "end": 39.097
+        },
+        {
+          "word": "half",
+          "start": 39.097,
+          "end": 39.297
+        },
+        {
+          "word": "Moon.",
+          "start": 39.297,
+          "end": 39.617
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": "You could see it in the daytime sky for months.",
+      "file": "public/voice/betelgeuse-long/day.fa612ea1d620.wav",
+      "start": 40.335,
+      "duration": 2.636,
+      "speed": 1,
+      "words": [
+        {
+          "word": "You",
+          "start": 40.335,
+          "end": 40.435
+        },
+        {
+          "word": "could",
+          "start": 40.435,
+          "end": 40.555
+        },
+        {
+          "word": "see",
+          "start": 40.555,
+          "end": 40.795
+        },
+        {
+          "word": "it",
+          "start": 40.795,
+          "end": 40.975
+        },
+        {
+          "word": "in",
+          "start": 40.975,
+          "end": 41.075
+        },
+        {
+          "word": "the",
+          "start": 41.075,
+          "end": 41.175
+        },
+        {
+          "word": "daytime",
+          "start": 41.175,
+          "end": 41.355
+        },
+        {
+          "word": "sky",
+          "start": 41.355,
+          "end": 41.855
+        },
+        {
+          "word": "for",
+          "start": 41.855,
+          "end": 42.235
+        },
+        {
+          "word": "months.",
+          "start": 42.235,
+          "end": 42.515
+        }
+      ]
+    },
+    {
+      "id": "safe",
+      "text": "We are about five hundred and fifty light-years away, far too distant to be harmed.",
+      "file": "public/voice/betelgeuse-long/safe.1b79bd668d50.wav",
+      "start": 43.371,
+      "duration": 4.83,
+      "speed": 1,
+      "words": [
+        {
+          "word": "We",
+          "start": 43.371,
+          "end": 43.531
+        },
+        {
+          "word": "are",
+          "start": 43.531,
+          "end": 43.671
+        },
+        {
+          "word": "about",
+          "start": 43.671,
+          "end": 43.931
+        },
+        {
+          "word": "five",
+          "start": 43.931,
+          "end": 43.981
+        },
+        {
+          "word": "hundred",
+          "start": 43.931,
+          "end": 43.981
+        },
+        {
+          "word": "and",
+          "start": 43.931,
+          "end": 44.411
+        },
+        {
+          "word": "fifty",
+          "start": 44.411,
+          "end": 45.371
+        },
+        {
+          "word": "light-years",
+          "start": 45.371,
+          "end": 45.611
+        },
+        {
+          "word": "away,",
+          "start": 45.611,
+          "end": 45.971
+        },
+        {
+          "word": "far",
+          "start": 46.691,
+          "end": 46.741
+        },
+        {
+          "word": "too",
+          "start": 46.691,
+          "end": 46.931
+        },
+        {
+          "word": "distant",
+          "start": 46.931,
+          "end": 47.251
+        },
+        {
+          "word": "to",
+          "start": 47.251,
+          "end": 47.511
+        },
+        {
+          "word": "be",
+          "start": 47.511,
+          "end": 47.611
+        },
+        {
+          "word": "harmed.",
+          "start": 47.611,
+          "end": 47.911
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "text": "That also means we see it as it was five and a half centuries ago.",
+      "file": "public/voice/betelgeuse-long/past.8417ea7e906a.wav",
+      "start": 48.6,
+      "duration": 3.807,
+      "speed": 1,
+      "words": [
+        {
+          "word": "That",
+          "start": 48.6,
+          "end": 48.7
+        },
+        {
+          "word": "also",
+          "start": 48.7,
+          "end": 48.86
+        },
+        {
+          "word": "means",
+          "start": 48.86,
+          "end": 49.2
+        },
+        {
+          "word": "we",
+          "start": 49.2,
+          "end": 49.64
+        },
+        {
+          "word": "see",
+          "start": 49.64,
+          "end": 49.86
+        },
+        {
+          "word": "it",
+          "start": 49.86,
+          "end": 50.02
+        },
+        {
+          "word": "as",
+          "start": 50.02,
+          "end": 50.16
+        },
+        {
+          "word": "it",
+          "start": 50.16,
+          "end": 50.26
+        },
+        {
+          "word": "was",
+          "start": 50.26,
+          "end": 50.46
+        },
+        {
+          "word": "five",
+          "start": 50.46,
+          "end": 50.84
+        },
+        {
+          "word": "and",
+          "start": 50.84,
+          "end": 51
+        },
+        {
+          "word": "a",
+          "start": 51,
+          "end": 51.08
+        },
+        {
+          "word": "half",
+          "start": 51.08,
+          "end": 51.14
+        },
+        {
+          "word": "centuries",
+          "start": 51.14,
+          "end": 51.54
+        },
+        {
+          "word": "ago.",
+          "start": 51.54,
+          "end": 52.02
+        }
+      ]
+    },
+    {
+      "id": "remnant",
+      "text": "What it leaves behind will be a neutron star, only about twenty kilometres wide.",
+      "file": "public/voice/betelgeuse-long/remnant.74f8a2f5bef7.wav",
+      "start": 52.807,
+      "duration": 4.648,
+      "speed": 1,
+      "words": [
+        {
+          "word": "What",
+          "start": 52.807,
+          "end": 52.927
+        },
+        {
+          "word": "it",
+          "start": 52.927,
+          "end": 53.047
+        },
+        {
+          "word": "leaves",
+          "start": 53.047,
+          "end": 53.207
+        },
+        {
+          "word": "behind",
+          "start": 53.207,
+          "end": 53.747
+        },
+        {
+          "word": "will",
+          "start": 53.747,
+          "end": 54.027
+        },
+        {
+          "word": "be",
+          "start": 54.027,
+          "end": 54.187
+        },
+        {
+          "word": "a",
+          "start": 54.187,
+          "end": 54.287
+        },
+        {
+          "word": "neutron",
+          "start": 54.287,
+          "end": 54.487
+        },
+        {
+          "word": "star,",
+          "start": 54.487,
+          "end": 54.987
+        },
+        {
+          "word": "only",
+          "start": 55.347,
+          "end": 55.647
+        },
+        {
+          "word": "about",
+          "start": 55.647,
+          "end": 55.847
+        },
+        {
+          "word": "twenty",
+          "start": 55.847,
+          "end": 56.287
+        },
+        {
+          "word": "kilometres",
+          "start": 56.287,
+          "end": 56.567
+        },
+        {
+          "word": "wide.",
+          "start": 56.567,
+          "end": 57.287
+        }
+      ]
+    },
+    {
+      "id": "end-l",
+      "text": "Until then, look for the red star at Orion's shoulder. It is still there, for now.",
+      "file": "public/voice/betelgeuse-long/end-l.3b7e993e0ad3.wav",
+      "start": 57.855,
+      "duration": 5.398,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Until",
+          "start": 57.855,
+          "end": 58.095
+        },
+        {
+          "word": "then,",
+          "start": 58.095,
+          "end": 58.395
+        },
+        {
+          "word": "look",
+          "start": 58.775,
+          "end": 59.035
+        },
+        {
+          "word": "for",
+          "start": 59.035,
+          "end": 59.175
+        },
+        {
+          "word": "the",
+          "start": 59.175,
+          "end": 59.255
+        },
+        {
+          "word": "red",
+          "start": 59.255,
+          "end": 59.435
+        },
+        {
+          "word": "star",
+          "start": 59.435,
+          "end": 59.735
+        },
+        {
+          "word": "at",
+          "start": 59.735,
+          "end": 60.055
+        },
+        {
+          "word": "Orion's",
+          "start": 60.055,
+          "end": 60.515
+        },
+        {
+          "word": "shoulder.",
+          "start": 60.515,
+          "end": 60.695
+        },
+        {
+          "word": "It",
+          "start": 61.415,
+          "end": 61.515
+        },
+        {
+          "word": "is",
+          "start": 61.515,
+          "end": 61.615
+        },
+        {
+          "word": "still",
+          "start": 61.615,
+          "end": 61.855
+        },
+        {
+          "word": "there,",
+          "start": 61.855,
+          "end": 62.135
+        },
+        {
+          "word": "for",
+          "start": 62.475,
+          "end": 62.675
+        },
+        {
+          "word": "now.",
+          "start": 62.675,
+          "end": 62.895
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Follow for more cosmic scale.",
+      "file": "public/voice/betelgeuse-long/cta.f8498ab25592.wav",
+      "start": 63.653,
+      "duration": 2.08,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Follow",
+          "start": 63.653,
+          "end": 63.953
+        },
+        {
+          "word": "for",
+          "start": 63.953,
+          "end": 64.273
+        },
+        {
+          "word": "more",
+          "start": 64.273,
+          "end": 64.513
+        },
+        {
+          "word": "cosmic",
+          "start": 64.513,
+          "end": 64.973
+        },
+        {
+          "word": "scale.",
+          "start": 64.973,
+          "end": 65.533
+        }
+      ]
+    }
+  ]
+}
