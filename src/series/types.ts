@@ -111,6 +111,8 @@ export interface EpisodeSpec {
 
 /** Radius (design px at 1080) a featured body is shown at. */
 export const FIT = 300;
+/** Scene unit: 1 at 1080 on the short side. */
+export const sceneUnit = (w: number, h: number) => Math.min(w, h) / 1080;
 /** Seconds between orbit reveals (shared by visuals and soundtrack). */
 export const orbitStagger = (dur: number, n: number) => Math.min(0.5, Math.max(0.15, (dur - 1.2) / Math.max(1, n)));
 

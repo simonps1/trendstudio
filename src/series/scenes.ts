@@ -13,7 +13,7 @@ import { blob, drawStarfield, softSprite } from "../videos/star-life/cosmos";
 import type { PlacedBody } from "./BodiesGL";
 import { zoomTime, type EpisodeLayout, type LaidOutBeat } from "./layout";
 import { drawHost, hostAppear, hostSpot, talkLevel } from "./host";
-import { extent, FIT, orbitStagger, type Body, type Visual } from "./types";
+import { extent, FIT, orbitStagger, sceneUnit, type Body, type Visual } from "./types";
 
 type Ctx = CanvasRenderingContext2D;
 
@@ -60,7 +60,7 @@ export function cameraFx(layout: EpisodeLayout, t: number, u: number) {
 
 // ------------------------------------------------------------ bodies
 
-function compareGeometry(v: Extract<Visual, { type: "compare" }>, lt: number, cy: number, fit: number) {
+function compareGeometry(v: Extract<Visual, { type: "compare" }>, lt: number, cy: number, fit: number, wide = false) {
   const e = zoomEase(lt, v);
   // world: `from` at the origin, `to` directly above it
   // gap between them: a tenth of the big body, but never so far that the big one is off-screen at the start
@@ -71,7 +71,12 @@ function compareGeometry(v: Extract<Visual, { type: "compare" }>, lt: number, cy
   // the small body slides steadily from the centre to just below the big one
   const camY = (e * toY * (fit / rt)) / s;
   const sy = (wy: number) => cy + (wy - camY) * s;
-  return { e, s, toScreenY: sy(toY), fromScreenY: sy(0) };
+  // widescreen: the captions run along the bottom, so the small body ends beside the big one, not under it
+  if (wide) {
+    const r = rf * s, rest = cy + fit - Math.min(r, fit);
+    return { e, s, toScreenY: sy(toY), fromScreenY: Math.min(sy(0), rest), fromDx: e * (fit * 1.14 + r) };
+  }
+  return { e, s, toScreenY: sy(toY), fromScreenY: sy(0), fromDx: 0 };
 }
 
 /** Two similar bodies side by side: shared scale, full extents (rings included) inside 900 px. */
@@ -152,10 +157,10 @@ export function placeBodies(layout: EpisodeLayout, t: number, w: number, h: numb
       return [{ body: v.body, x: cx + dx * w, y: cy + dy * h, r: (fit / extent(v.body)) * pop * scale }];
     }
     case "compare": {
-      const g = compareGeometry(v, lt, cy, fit);
+      const g = compareGeometry(v, lt, cy, fit, w > h);
       return [
         { body: v.to, x: cx, y: g.toScreenY, r: v.to.radius * g.s },
-        { body: v.from, x: cx, y: g.fromScreenY, r: v.from.radius * g.s },
+        { body: v.from, x: cx + g.fromDx, y: g.fromScreenY, r: v.from.radius * g.s },
       ];
     }
     case "orbits":
@@ -236,7 +241,8 @@ function nameplate(d: DrawContext, b: Body, cx: number, cy: number, alpha: numbe
   if (note) label(ctx, note.toUpperCase(), cx, y + (headline ? 80 : 72) * u, (headline ? 58 : 42) * u * k, alpha, "Anton", "#ffd23f");
 }
 
-export function drawOverlay(d: DrawContext, layout: EpisodeLayout) {
+export function drawOverlay(d0: DrawContext, layout: EpisodeLayout) {
+  const d = { ...d0, u: sceneUnit(d0.width, d0.height) };
   const { ctx, t, width: w, height: h, u } = d;
   const b = active(layout, t);
   const v = b.beat.visual, lt = t - b.start, dur = b.end - b.start;
@@ -280,7 +286,7 @@ export function drawOverlay(d: DrawContext, layout: EpisodeLayout) {
 
   if (v.type === "compare") {
     const Z = zoomTime(v);
-    const g = compareGeometry(v, lt, cy, fit);
+    const g = compareGeometry(v, lt, cy, fit, w > h);
     if (!v.open) nameplate(d, v.from, cx, cy, 1 - progress(lt, 0, 0.18));
     // on a cold open the big body's name waits until it has pulled back clear of the words
     nameplate(d, v.to, cx, cy, progress(lt, Z - (v.open ? 0.45 : 0.03), Z + (v.open ? -0.15 : 0.08)), progress(lt, Z - (v.open ? 0.45 : 0.03), Z + 0.3));
@@ -292,18 +298,18 @@ export function drawOverlay(d: DrawContext, layout: EpisodeLayout) {
         // the first words point at this dot, so make it impossible to miss: target rings pulsing around it
         const hold = 1 - progress(lt, dur - 0.9, dur - 0.3);
         // a dark pad behind the dot and its tag, so they read even against a bright star's glow
-        const px = cx + 86 * u, pad = ctx.createRadialGradient(px, g.fromScreenY, 0, px, g.fromScreenY, 230 * u);
+        const px = cx + g.fromDx + 86 * u, pad = ctx.createRadialGradient(px, g.fromScreenY, 0, px, g.fromScreenY, 230 * u);
         pad.addColorStop(0, `rgba(3,4,11,${0.62 * a})`); pad.addColorStop(0.55, `rgba(3,4,11,${0.4 * a})`); pad.addColorStop(1, "rgba(3,4,11,0)");
         ctx.fillStyle = pad; ctx.fillRect(px - 230 * u, g.fromScreenY - 230 * u, 460 * u, 460 * u);
         ctx.globalCompositeOperation = "lighter";
         for (let k = 0; k < 2; k++) {
           const ph = (((lt * 1.25 + k * 0.5) % 1) + 1) % 1;
           ctx.strokeStyle = `rgba(255,210,63,${(1 - ph) * 0.95 * hold * a})`; ctx.lineWidth = (5 - 3 * ph) * u;
-          ctx.beginPath(); ctx.arc(cx, g.fromScreenY, Math.max(fromR, 4 * u) + (14 + 62 * ph) * u, 0, Math.PI * 2); ctx.stroke();
+          ctx.beginPath(); ctx.arc(cx + g.fromDx, g.fromScreenY, Math.max(fromR, 4 * u) + (14 + 62 * ph) * u, 0, Math.PI * 2); ctx.stroke();
         }
         ctx.globalCompositeOperation = "source-over";
       }
-      const x0 = cx + Math.max(fromR, 4 * u) + (v.open ? 26 : 14) * u, big = v.open ? 1.5 : 1;
+      const x0 = cx + g.fromDx + Math.max(fromR, 4 * u) + (v.open ? 26 : 14) * u, big = v.open ? 1.5 : 1;
       ctx.globalAlpha = a; ctx.strokeStyle = v.open ? "rgba(255,210,63,0.95)" : "rgba(255,255,255,0.85)"; ctx.lineWidth = 2.5 * u * big;
       ctx.beginPath(); ctx.moveTo(x0, g.fromScreenY); ctx.lineTo(x0 + 34 * u, g.fromScreenY); ctx.stroke(); ctx.globalAlpha = 1;
       label(ctx, v.from.name.toUpperCase(), x0 + 46 * u, g.fromScreenY, 34 * u * big, a, v.open ? "Anton" : "Inter", v.open ? "#ffd23f" : "#fff", "left");

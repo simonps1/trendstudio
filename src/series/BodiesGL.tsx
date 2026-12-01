@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef } from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import type { Body } from "./types";
+import { sceneUnit, type Body } from "./types";
 
 /** A body placed on screen (pixels). Drawn in array order: later = on top. */
 export interface PlacedBody { body: Body; x: number; y: number; r: number }
@@ -355,7 +355,7 @@ export const BodiesGL: React.FC<{ place: (t: number, w: number, h: number, u: nu
     if (!ref.current) return;
     state.current ??= init(ref.current);
     const { gl, pick, fbo, tex, sw, sh } = state.current;
-    const t = frame / fps, u = Math.min(width, height) / 1080;
+    const t = frame / fps, u = sceneUnit(width, height);
     const bodies = place(t, width, height, u).slice(-MAX);
     const n = Math.max(1, bodies.length);
     const A = new Float32Array(n * 4).fill(-1), C = new Float32Array(n * 4), D = new Float32Array(n * 4);
@@ -390,7 +390,7 @@ export const BodiesGL: React.FC<{ place: (t: number, w: number, h: number, u: nu
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     gl.finish();
   }, [frame, fps, width, height, place]);
-  const t = frame / fps, u = Math.min(width, height) / 1080;
+  const t = frame / fps, u = sceneUnit(width, height);
   const photos = place(t, width, height, u).slice(-MAX).filter((b) => b.body.image && b.r >= PHOTO_FROM * u);
   return (
     <AbsoluteFill>
