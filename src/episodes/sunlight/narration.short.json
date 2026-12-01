@@ -1,1 +1,467 @@
-{"voice":"chatterbox:calm","model":"resemble-ai/chatterbox","alignment":"whisper","lines":[]}
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "The sunlight on your face is older than every city on Earth.",
+      "file": "public/voice/sunlight/hook.50abe9b1484b.wav",
+      "start": 0.25,
+      "duration": 2.821,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "The",
+          "start": 0.25,
+          "end": 0.33
+        },
+        {
+          "word": "sunlight",
+          "start": 0.33,
+          "end": 0.55
+        },
+        {
+          "word": "on",
+          "start": 0.55,
+          "end": 0.83
+        },
+        {
+          "word": "your",
+          "start": 0.83,
+          "end": 0.93
+        },
+        {
+          "word": "face",
+          "start": 0.93,
+          "end": 1.15
+        },
+        {
+          "word": "is",
+          "start": 1.15,
+          "end": 1.41
+        },
+        {
+          "word": "older",
+          "start": 1.41,
+          "end": 1.67
+        },
+        {
+          "word": "than",
+          "start": 1.67,
+          "end": 1.95
+        },
+        {
+          "word": "every",
+          "start": 1.95,
+          "end": 2.17
+        },
+        {
+          "word": "city",
+          "start": 2.17,
+          "end": 2.41
+        },
+        {
+          "word": "on",
+          "start": 2.41,
+          "end": 2.59
+        },
+        {
+          "word": "Earth.",
+          "start": 2.59,
+          "end": 2.83
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "text": "It was made in the Sun's core, more than a hundred thousand years ago.",
+      "file": "public/voice/sunlight/core.54f5890578f3.wav",
+      "start": 3.471,
+      "duration": 4.182,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 3.471,
+          "end": 3.571
+        },
+        {
+          "word": "was",
+          "start": 3.571,
+          "end": 3.691
+        },
+        {
+          "word": "made",
+          "start": 3.691,
+          "end": 4.011
+        },
+        {
+          "word": "in",
+          "start": 4.011,
+          "end": 4.331
+        },
+        {
+          "word": "the",
+          "start": 4.331,
+          "end": 4.451
+        },
+        {
+          "word": "Sun's",
+          "start": 4.451,
+          "end": 4.891
+        },
+        {
+          "word": "core,",
+          "start": 4.891,
+          "end": 5.151
+        },
+        {
+          "word": "more",
+          "start": 5.151,
+          "end": 5.731
+        },
+        {
+          "word": "than",
+          "start": 5.731,
+          "end": 5.931
+        },
+        {
+          "word": "a",
+          "start": 5.931,
+          "end": 5.981
+        },
+        {
+          "word": "hundred",
+          "start": 5.931,
+          "end": 6.291
+        },
+        {
+          "word": "thousand",
+          "start": 6.291,
+          "end": 6.791
+        },
+        {
+          "word": "years",
+          "start": 6.791,
+          "end": 7.011
+        },
+        {
+          "word": "ago.",
+          "start": 7.011,
+          "end": 7.411
+        }
+      ]
+    },
+    {
+      "id": "trapped",
+      "text": "The inside of the Sun is so dense that light spends all that time fighting its way out.",
+      "file": "public/voice/sunlight/trapped.9ddab32bae63.wav",
+      "start": 8.052,
+      "duration": 5.557,
+      "speed": 1,
+      "words": [
+        {
+          "word": "The",
+          "start": 8.072,
+          "end": 8.392
+        },
+        {
+          "word": "inside",
+          "start": 8.392,
+          "end": 8.712
+        },
+        {
+          "word": "of",
+          "start": 8.712,
+          "end": 8.992
+        },
+        {
+          "word": "the",
+          "start": 8.992,
+          "end": 9.112
+        },
+        {
+          "word": "Sun",
+          "start": 9.112,
+          "end": 9.312
+        },
+        {
+          "word": "is",
+          "start": 9.312,
+          "end": 9.592
+        },
+        {
+          "word": "so",
+          "start": 9.592,
+          "end": 9.812
+        },
+        {
+          "word": "dense",
+          "start": 9.812,
+          "end": 10.212
+        },
+        {
+          "word": "that",
+          "start": 10.212,
+          "end": 10.672
+        },
+        {
+          "word": "light",
+          "start": 10.672,
+          "end": 10.872
+        },
+        {
+          "word": "spends",
+          "start": 10.872,
+          "end": 11.252
+        },
+        {
+          "word": "all",
+          "start": 11.252,
+          "end": 11.612
+        },
+        {
+          "word": "that",
+          "start": 11.612,
+          "end": 11.792
+        },
+        {
+          "word": "time",
+          "start": 11.792,
+          "end": 12.192
+        },
+        {
+          "word": "fighting",
+          "start": 12.192,
+          "end": 12.552
+        },
+        {
+          "word": "its",
+          "start": 12.552,
+          "end": 12.832
+        },
+        {
+          "word": "way",
+          "start": 12.832,
+          "end": 13.012
+        },
+        {
+          "word": "out.",
+          "start": 13.012,
+          "end": 13.412
+        }
+      ]
+    },
+    {
+      "id": "trip",
+      "text": "Once it escapes, the trip to you takes just eight minutes.",
+      "file": "public/voice/sunlight/trip.caf49c775ba4.wav",
+      "start": 14.009,
+      "duration": 3.489,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Once",
+          "start": 14.009,
+          "end": 14.249
+        },
+        {
+          "word": "it",
+          "start": 14.249,
+          "end": 14.369
+        },
+        {
+          "word": "escapes,",
+          "start": 14.369,
+          "end": 14.709
+        },
+        {
+          "word": "the",
+          "start": 15.029,
+          "end": 15.129
+        },
+        {
+          "word": "trip",
+          "start": 15.129,
+          "end": 15.309
+        },
+        {
+          "word": "to",
+          "start": 15.309,
+          "end": 15.529
+        },
+        {
+          "word": "you",
+          "start": 15.529,
+          "end": 15.729
+        },
+        {
+          "word": "takes",
+          "start": 15.729,
+          "end": 16.109
+        },
+        {
+          "word": "just",
+          "start": 16.109,
+          "end": 16.369
+        },
+        {
+          "word": "eight",
+          "start": 16.369,
+          "end": 16.649
+        },
+        {
+          "word": "minutes.",
+          "start": 16.649,
+          "end": 17.049
+        }
+      ]
+    },
+    {
+      "id": "burn",
+      "text": "To make that light, the Sun burns through four million tonnes of itself every second.",
+      "file": "public/voice/sunlight/burn.d3a9c62eb1b9.wav",
+      "start": 17.898,
+      "duration": 4.909,
+      "speed": 1,
+      "words": [
+        {
+          "word": "To",
+          "start": 17.898,
+          "end": 17.998
+        },
+        {
+          "word": "make",
+          "start": 17.998,
+          "end": 18.138
+        },
+        {
+          "word": "that",
+          "start": 18.138,
+          "end": 18.378
+        },
+        {
+          "word": "light,",
+          "start": 18.378,
+          "end": 18.638
+        },
+        {
+          "word": "the",
+          "start": 19.058,
+          "end": 19.158
+        },
+        {
+          "word": "Sun",
+          "start": 19.158,
+          "end": 19.358
+        },
+        {
+          "word": "burns",
+          "start": 19.358,
+          "end": 19.658
+        },
+        {
+          "word": "through",
+          "start": 19.658,
+          "end": 19.998
+        },
+        {
+          "word": "four",
+          "start": 19.998,
+          "end": 20.378
+        },
+        {
+          "word": "million",
+          "start": 20.378,
+          "end": 20.658
+        },
+        {
+          "word": "tonnes",
+          "start": 20.658,
+          "end": 20.958
+        },
+        {
+          "word": "of",
+          "start": 20.958,
+          "end": 21.258
+        },
+        {
+          "word": "itself",
+          "start": 21.258,
+          "end": 21.638
+        },
+        {
+          "word": "every",
+          "start": 21.638,
+          "end": 21.978
+        },
+        {
+          "word": "second.",
+          "start": 21.978,
+          "end": 22.538
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "And it has enough left for another five billion years.",
+      "file": "public/voice/sunlight/end.5fe8bc97c270.wav",
+      "start": 23.207,
+      "duration": 3.08,
+      "speed": 1,
+      "words": [
+        {
+          "word": "And",
+          "start": 23.207,
+          "end": 23.347
+        },
+        {
+          "word": "it",
+          "start": 23.347,
+          "end": 23.467
+        },
+        {
+          "word": "has",
+          "start": 23.467,
+          "end": 23.587
+        },
+        {
+          "word": "enough",
+          "start": 23.587,
+          "end": 23.887
+        },
+        {
+          "word": "left",
+          "start": 23.887,
+          "end": 24.167
+        },
+        {
+          "word": "for",
+          "start": 24.167,
+          "end": 24.467
+        },
+        {
+          "word": "another",
+          "start": 24.467,
+          "end": 24.687
+        },
+        {
+          "word": "five",
+          "start": 24.687,
+          "end": 25.087
+        },
+        {
+          "word": "billion",
+          "start": 25.087,
+          "end": 25.467
+        },
+        {
+          "word": "years.",
+          "start": 25.467,
+          "end": 25.867
+        }
+      ]
+    }
+  ]
+}

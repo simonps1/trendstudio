@@ -1,1 +1,487 @@
-{"voice":"chatterbox:calm","model":"resemble-ai/chatterbox","alignment":"whisper","lines":[]}
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "This star gives off more light in seven seconds than our Sun does in a year.",
+      "file": "public/voice/r136a1/hook.e8b02c35898a.wav",
+      "start": 0.25,
+      "duration": 3.805,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "This",
+          "start": 0.25,
+          "end": 0.39
+        },
+        {
+          "word": "star",
+          "start": 0.39,
+          "end": 0.61
+        },
+        {
+          "word": "gives",
+          "start": 0.61,
+          "end": 0.85
+        },
+        {
+          "word": "off",
+          "start": 0.85,
+          "end": 1.05
+        },
+        {
+          "word": "more",
+          "start": 1.05,
+          "end": 1.31
+        },
+        {
+          "word": "light",
+          "start": 1.31,
+          "end": 1.53
+        },
+        {
+          "word": "in",
+          "start": 1.53,
+          "end": 1.77
+        },
+        {
+          "word": "seven",
+          "start": 1.77,
+          "end": 2.05
+        },
+        {
+          "word": "seconds",
+          "start": 2.05,
+          "end": 2.37
+        },
+        {
+          "word": "than",
+          "start": 2.37,
+          "end": 2.69
+        },
+        {
+          "word": "our",
+          "start": 2.69,
+          "end": 2.83
+        },
+        {
+          "word": "Sun",
+          "start": 2.83,
+          "end": 3.05
+        },
+        {
+          "word": "does",
+          "start": 3.05,
+          "end": 3.31
+        },
+        {
+          "word": "in",
+          "start": 3.31,
+          "end": 3.51
+        },
+        {
+          "word": "a",
+          "start": 3.51,
+          "end": 3.59
+        },
+        {
+          "word": "year.",
+          "start": 3.59,
+          "end": 3.81
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": "It is the heaviest star ever found, with the mass of about two hundred Suns.",
+      "file": "public/voice/r136a1/name.6cc81d6738d0.wav",
+      "start": 4.455,
+      "duration": 4.693,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.455,
+          "end": 4.535
+        },
+        {
+          "word": "is",
+          "start": 4.535,
+          "end": 4.655
+        },
+        {
+          "word": "the",
+          "start": 4.655,
+          "end": 4.795
+        },
+        {
+          "word": "heaviest",
+          "start": 4.795,
+          "end": 5.175
+        },
+        {
+          "word": "star",
+          "start": 5.175,
+          "end": 5.515
+        },
+        {
+          "word": "ever",
+          "start": 5.515,
+          "end": 5.795
+        },
+        {
+          "word": "found,",
+          "start": 5.795,
+          "end": 6.215
+        },
+        {
+          "word": "with",
+          "start": 6.215,
+          "end": 6.715
+        },
+        {
+          "word": "the",
+          "start": 6.715,
+          "end": 6.855
+        },
+        {
+          "word": "mass",
+          "start": 6.855,
+          "end": 7.115
+        },
+        {
+          "word": "of",
+          "start": 7.115,
+          "end": 7.415
+        },
+        {
+          "word": "about",
+          "start": 7.415,
+          "end": 7.655
+        },
+        {
+          "word": "two",
+          "start": 7.655,
+          "end": 7.705
+        },
+        {
+          "word": "hundred",
+          "start": 7.655,
+          "end": 7.995
+        },
+        {
+          "word": "Suns.",
+          "start": 7.995,
+          "end": 9.055
+        }
+      ]
+    },
+    {
+      "id": "bright",
+      "text": "It is only forty times wider than the Sun, but millions of times brighter.",
+      "file": "public/voice/r136a1/bright.57bccab875f1.wav",
+      "start": 9.548,
+      "duration": 4.557,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 9.548,
+          "end": 9.668
+        },
+        {
+          "word": "is",
+          "start": 9.668,
+          "end": 9.788
+        },
+        {
+          "word": "only",
+          "start": 9.788,
+          "end": 10.008
+        },
+        {
+          "word": "forty",
+          "start": 10.008,
+          "end": 10.328
+        },
+        {
+          "word": "times",
+          "start": 10.328,
+          "end": 10.708
+        },
+        {
+          "word": "wider",
+          "start": 10.708,
+          "end": 10.948
+        },
+        {
+          "word": "than",
+          "start": 10.948,
+          "end": 11.308
+        },
+        {
+          "word": "the",
+          "start": 11.308,
+          "end": 11.428
+        },
+        {
+          "word": "Sun,",
+          "start": 11.428,
+          "end": 11.628
+        },
+        {
+          "word": "but",
+          "start": 12.228,
+          "end": 12.408
+        },
+        {
+          "word": "millions",
+          "start": 12.408,
+          "end": 12.768
+        },
+        {
+          "word": "of",
+          "start": 12.768,
+          "end": 13.148
+        },
+        {
+          "word": "times",
+          "start": 13.148,
+          "end": 13.368
+        },
+        {
+          "word": "brighter.",
+          "start": 13.368,
+          "end": 13.788
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": "Swap it for our Sun, and Earth would end up hotter than the Sun's own surface.",
+      "file": "public/voice/r136a1/swap.119a08c68273.wav",
+      "start": 14.505,
+      "duration": 4.477,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Swap",
+          "start": 14.505,
+          "end": 14.745
+        },
+        {
+          "word": "it",
+          "start": 14.745,
+          "end": 14.945
+        },
+        {
+          "word": "for",
+          "start": 14.945,
+          "end": 15.125
+        },
+        {
+          "word": "our",
+          "start": 15.125,
+          "end": 15.325
+        },
+        {
+          "word": "Sun,",
+          "start": 15.325,
+          "end": 15.585
+        },
+        {
+          "word": "and",
+          "start": 16.025,
+          "end": 16.105
+        },
+        {
+          "word": "Earth",
+          "start": 16.105,
+          "end": 16.365
+        },
+        {
+          "word": "would",
+          "start": 16.365,
+          "end": 16.565
+        },
+        {
+          "word": "end",
+          "start": 16.565,
+          "end": 16.805
+        },
+        {
+          "word": "up",
+          "start": 16.805,
+          "end": 16.945
+        },
+        {
+          "word": "hotter",
+          "start": 16.945,
+          "end": 17.185
+        },
+        {
+          "word": "than",
+          "start": 17.185,
+          "end": 17.505
+        },
+        {
+          "word": "the",
+          "start": 17.505,
+          "end": 17.625
+        },
+        {
+          "word": "Sun's",
+          "start": 17.625,
+          "end": 17.985
+        },
+        {
+          "word": "own",
+          "start": 17.985,
+          "end": 18.145
+        },
+        {
+          "word": "surface.",
+          "start": 18.145,
+          "end": 18.585
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "text": "It burns so fast that it will last only a few million years.",
+      "file": "public/voice/r136a1/life.cf0cde487dc1.wav",
+      "start": 19.382,
+      "duration": 3.136,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 19.382,
+          "end": 19.482
+        },
+        {
+          "word": "burns",
+          "start": 19.482,
+          "end": 19.622
+        },
+        {
+          "word": "so",
+          "start": 19.622,
+          "end": 19.902
+        },
+        {
+          "word": "fast",
+          "start": 19.902,
+          "end": 20.202
+        },
+        {
+          "word": "that",
+          "start": 20.202,
+          "end": 20.502
+        },
+        {
+          "word": "it",
+          "start": 20.502,
+          "end": 20.582
+        },
+        {
+          "word": "will",
+          "start": 20.582,
+          "end": 20.682
+        },
+        {
+          "word": "last",
+          "start": 20.682,
+          "end": 20.902
+        },
+        {
+          "word": "only",
+          "start": 20.902,
+          "end": 21.142
+        },
+        {
+          "word": "a",
+          "start": 21.142,
+          "end": 21.322
+        },
+        {
+          "word": "few",
+          "start": 21.322,
+          "end": 21.462
+        },
+        {
+          "word": "million",
+          "start": 21.462,
+          "end": 21.662
+        },
+        {
+          "word": "years.",
+          "start": 21.662,
+          "end": 22.102
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "Luckily, it is a hundred and sixty thousand light-years away.",
+      "file": "public/voice/r136a1/end.414d3c655f61.wav",
+      "start": 22.918,
+      "duration": 3.466,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Luckily,",
+          "start": 22.918,
+          "end": 23.258
+        },
+        {
+          "word": "it",
+          "start": 23.558,
+          "end": 23.658
+        },
+        {
+          "word": "is",
+          "start": 23.658,
+          "end": 23.818
+        },
+        {
+          "word": "a",
+          "start": 23.818,
+          "end": 23.868
+        },
+        {
+          "word": "hundred",
+          "start": 23.818,
+          "end": 23.868
+        },
+        {
+          "word": "and",
+          "start": 23.818,
+          "end": 23.998
+        },
+        {
+          "word": "sixty",
+          "start": 23.998,
+          "end": 25.278
+        },
+        {
+          "word": "thousand",
+          "start": 25.278,
+          "end": 25.558
+        },
+        {
+          "word": "light-years",
+          "start": 25.558,
+          "end": 25.738
+        },
+        {
+          "word": "away.",
+          "start": 25.738,
+          "end": 26.118
+        }
+      ]
+    }
+  ]
+}
