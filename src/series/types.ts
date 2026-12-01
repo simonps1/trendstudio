@@ -80,6 +80,9 @@ export interface Beat {
 
 export type Variant = "short" | "long";
 
+/** Which cuts an episode has. Most have both; a short-only episode sets `cuts: ["short"]`. */
+export const cutsOf = (spec: EpisodeSpec): Variant[] => spec.cuts ?? ["short", "long"];
+
 /** Every posted video gets its own number, so no two videos show the same "EP". */
 export const episodeNumber = (spec: EpisodeSpec, variant: Variant) => (variant === "long" ? spec.episodeLong : spec.episode);
 
@@ -90,6 +93,8 @@ export interface EpisodeSpec {
   episode: number;
   /** Number shown on the long cut, which is posted as its own video. */
   episodeLong: number;
+  /** Cuts that exist as videos (default: both). */
+  cuts?: Variant[];
   title: string;
   /** Cuts that leave out the "Cosmic Scale · EP n" line at the top (e.g. a video posted as a reply to a comment). */
   hideTag?: Variant[];

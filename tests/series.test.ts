@@ -2,10 +2,10 @@ import { describe, expect, it } from "vitest";
 import { MANIFEST } from "../src/core/manifest";
 import { EPISODES, episodeVideoId } from "../src/episodes";
 import { beatsFor, layoutEpisode, narrationLines } from "../src/series/layout";
-import type { Variant } from "../src/series/types";
+import { cutsOf, type Variant } from "../src/series/types";
 
 describe.each(EPISODES.map((e) => [e.spec.id, e] as const))("episode %s", (_id, e) => {
-  const cuts: Variant[] = ["short", "long"];
+  const cuts: Variant[] = cutsOf(e.spec);
   it("has unique beat ids and non-empty lines", () => {
     for (const v of cuts) {
       const ids = beatsFor(e.spec, v).map((b) => b.id);
@@ -31,7 +31,7 @@ describe.each(EPISODES.map((e) => [e.spec.id, e] as const))("episode %s", (_id, 
     const d = (v: Variant) => layoutEpisode(e.spec, v, e.tracks[v].lines.length ? e.tracks[v] : null).duration;
     expect(d("short")).toBeLessThan(59);
     expect(d("short")).toBeGreaterThan(20);
-    expect(d("long")).toBeGreaterThan(61);
+    if (cuts.includes("long")) expect(d("long")).toBeGreaterThan(61);
   });
   it("falls back to estimates when the voice track is stale", () => {
     const stale = { ...e.tracks.short, lines: e.tracks.short.lines.map((l) => ({ ...l, text: l.text + " changed" })) };
@@ -49,7 +49,7 @@ describe.each(EPISODES.map((e) => [e.spec.id, e] as const))("episode %s", (_id, 
 
 describe("episode numbers", () => {
   it("gives every posted video its own number", () => {
-    const shown = EPISODES.flatMap((e) => [e.spec.episode, e.spec.episodeLong]);
+    const shown = EPISODES.flatMap((e) => cutsOf(e.spec).map((v) => (v === "long" ? e.spec.episodeLong : e.spec.episode)));
     expect(new Set(shown).size).toBe(shown.length);
   });
 });

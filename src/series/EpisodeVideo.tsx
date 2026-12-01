@@ -48,7 +48,7 @@ const FollowTag: React.FC<{ spec: EpisodeSpec; ask?: string; duration: number; h
         fontFamily: FONT_DISPLAY, fontSize: 46 * u, letterSpacing: 2 * u, color: "#1c1200", background: "#ffd23f",
         padding: `${10 * u}px ${30 * u}px`, borderRadius: 10 * u, boxShadow: `0 ${10 * u}px ${40 * u}px rgba(255,180,50,0.55)`,
       }}>
-        FOLLOW FOR MORE
+        FOLLOW · NEW VIDEO EVERY DAY
       </div>
     </div>
   );

@@ -1,6 +1,6 @@
 import { EPISODES, episodeVideoId } from "../episodes";
 import { layoutEpisode, narrationLines } from "../series/layout";
-import { episodeNumber, type Variant } from "../series/types";
+import { cutsOf, episodeNumber } from "../series/types";
 import type { VideoMeta } from "./types";
 import { DURATION as STAR_LIFE_DURATION } from "../videos/star-life/timeline";
 import { DURATION as ZOOM_OUT_DURATION } from "../videos/zoom-out/timeline";
@@ -13,7 +13,7 @@ const usable = (t: { lines: unknown[] }) => (t.lines.length ? t : null);
 
 /** Each episode yields two videos: a Shorts cut (<60 s) and a long cut (>60 s, TikTok-eligible). */
 const EPISODE_VIDEOS: VideoMeta[] = EPISODES.flatMap((e) =>
-  (["short", "long"] as Variant[]).map((variant): VideoMeta => {
+  cutsOf(e.spec).map((variant): VideoMeta => {
     const id = episodeVideoId(e.spec.id, variant);
     const layout = () => layoutEpisode(e.spec, variant, usable(e.tracks[variant]) as never);
     return {
