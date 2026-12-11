@@ -1,1 +1,432 @@
-{"voice":"chatterbox:calm","model":"resemble-ai/chatterbox","alignment":"whisper","lines":[]}
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That dot beside the Moon is the biggest asteroid in the solar system.",
+      "file": "public/voice/ceres/hook.d401349fa3c2.wav",
+      "start": 0.25,
+      "duration": 3.713,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "That",
+          "start": 0.25,
+          "end": 0.43
+        },
+        {
+          "word": "dot",
+          "start": 0.43,
+          "end": 0.65
+        },
+        {
+          "word": "beside",
+          "start": 0.65,
+          "end": 0.93
+        },
+        {
+          "word": "the",
+          "start": 0.93,
+          "end": 1.19
+        },
+        {
+          "word": "Moon",
+          "start": 1.19,
+          "end": 1.41
+        },
+        {
+          "word": "is",
+          "start": 1.41,
+          "end": 1.87
+        },
+        {
+          "word": "the",
+          "start": 1.87,
+          "end": 1.99
+        },
+        {
+          "word": "biggest",
+          "start": 1.99,
+          "end": 2.21
+        },
+        {
+          "word": "asteroid",
+          "start": 2.21,
+          "end": 2.67
+        },
+        {
+          "word": "in",
+          "start": 2.67,
+          "end": 3.05
+        },
+        {
+          "word": "the",
+          "start": 3.05,
+          "end": 3.15
+        },
+        {
+          "word": "solar",
+          "start": 3.15,
+          "end": 3.33
+        },
+        {
+          "word": "system.",
+          "start": 3.33,
+          "end": 3.75
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": "It is called Ceres, and it would fit inside Texas.",
+      "file": "public/voice/ceres/name.b94ba487824c.wav",
+      "start": 4.363,
+      "duration": 3.216,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.363,
+          "end": 4.463
+        },
+        {
+          "word": "is",
+          "start": 4.463,
+          "end": 4.543
+        },
+        {
+          "word": "called",
+          "start": 4.543,
+          "end": 4.763
+        },
+        {
+          "word": "Ceres,",
+          "start": 4.763,
+          "end": 5.063
+        },
+        {
+          "word": "and",
+          "start": 5.063,
+          "end": 5.883
+        },
+        {
+          "word": "it",
+          "start": 5.883,
+          "end": 6.143
+        },
+        {
+          "word": "would",
+          "start": 6.143,
+          "end": 6.263
+        },
+        {
+          "word": "fit",
+          "start": 6.263,
+          "end": 6.443
+        },
+        {
+          "word": "inside",
+          "start": 6.443,
+          "end": 6.743
+        },
+        {
+          "word": "Texas.",
+          "start": 6.743,
+          "end": 7.183
+        }
+      ]
+    },
+    {
+      "id": "mass",
+      "text": "On its own, it holds a third of all the mass in the asteroid belt.",
+      "file": "public/voice/ceres/mass.42781dc333de.wav",
+      "start": 7.979,
+      "duration": 4.034,
+      "speed": 1,
+      "words": [
+        {
+          "word": "On",
+          "start": 7.979,
+          "end": 8.119
+        },
+        {
+          "word": "its",
+          "start": 8.119,
+          "end": 8.259
+        },
+        {
+          "word": "own,",
+          "start": 8.259,
+          "end": 8.639
+        },
+        {
+          "word": "it",
+          "start": 8.979,
+          "end": 9.199
+        },
+        {
+          "word": "holds",
+          "start": 9.199,
+          "end": 9.339
+        },
+        {
+          "word": "a",
+          "start": 9.339,
+          "end": 9.559
+        },
+        {
+          "word": "third",
+          "start": 9.559,
+          "end": 9.799
+        },
+        {
+          "word": "of",
+          "start": 9.799,
+          "end": 9.959
+        },
+        {
+          "word": "all",
+          "start": 9.959,
+          "end": 10.179
+        },
+        {
+          "word": "the",
+          "start": 10.179,
+          "end": 10.319
+        },
+        {
+          "word": "mass",
+          "start": 10.319,
+          "end": 10.599
+        },
+        {
+          "word": "in",
+          "start": 10.599,
+          "end": 10.879
+        },
+        {
+          "word": "the",
+          "start": 10.879,
+          "end": 10.979
+        },
+        {
+          "word": "asteroid",
+          "start": 10.979,
+          "end": 11.259
+        },
+        {
+          "word": "belt.",
+          "start": 11.259,
+          "end": 11.699
+        }
+      ]
+    },
+    {
+      "id": "belt",
+      "text": "And the whole belt put together weighs far less than our Moon.",
+      "file": "public/voice/ceres/belt.ad6a0cbf2c13.wav",
+      "start": 12.413,
+      "duration": 3.091,
+      "speed": 1,
+      "words": [
+        {
+          "word": "And",
+          "start": 12.413,
+          "end": 12.533
+        },
+        {
+          "word": "the",
+          "start": 12.533,
+          "end": 12.613
+        },
+        {
+          "word": "whole",
+          "start": 12.613,
+          "end": 12.793
+        },
+        {
+          "word": "belt",
+          "start": 12.793,
+          "end": 13.033
+        },
+        {
+          "word": "put",
+          "start": 13.033,
+          "end": 13.313
+        },
+        {
+          "word": "together",
+          "start": 13.313,
+          "end": 13.593
+        },
+        {
+          "word": "weighs",
+          "start": 13.593,
+          "end": 13.913
+        },
+        {
+          "word": "far",
+          "start": 13.913,
+          "end": 14.233
+        },
+        {
+          "word": "less",
+          "start": 14.233,
+          "end": 14.533
+        },
+        {
+          "word": "than",
+          "start": 14.533,
+          "end": 14.773
+        },
+        {
+          "word": "our",
+          "start": 14.773,
+          "end": 14.893
+        },
+        {
+          "word": "Moon.",
+          "start": 14.893,
+          "end": 15.133
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "text": "The rocks are so spread out that spacecraft fly straight through.",
+      "file": "public/voice/ceres/gap.d82c1727a725.wav",
+      "start": 15.904,
+      "duration": 3.375,
+      "speed": 1,
+      "words": [
+        {
+          "word": "The",
+          "start": 15.904,
+          "end": 16.004
+        },
+        {
+          "word": "rocks",
+          "start": 16.004,
+          "end": 16.184
+        },
+        {
+          "word": "are",
+          "start": 16.184,
+          "end": 16.464
+        },
+        {
+          "word": "so",
+          "start": 16.464,
+          "end": 16.684
+        },
+        {
+          "word": "spread",
+          "start": 16.684,
+          "end": 16.964
+        },
+        {
+          "word": "out",
+          "start": 16.964,
+          "end": 17.204
+        },
+        {
+          "word": "that",
+          "start": 17.204,
+          "end": 17.444
+        },
+        {
+          "word": "spacecraft",
+          "start": 17.444,
+          "end": 17.704
+        },
+        {
+          "word": "fly",
+          "start": 17.704,
+          "end": 18.344
+        },
+        {
+          "word": "straight",
+          "start": 18.344,
+          "end": 18.664
+        },
+        {
+          "word": "through.",
+          "start": 18.664,
+          "end": 18.964
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "Ceres is so round that we now call it a dwarf planet.",
+      "file": "public/voice/ceres/end.4a4e04c8a93d.wav",
+      "start": 19.679,
+      "duration": 3.284,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Ceres",
+          "start": 19.679,
+          "end": 20.019
+        },
+        {
+          "word": "is",
+          "start": 20.019,
+          "end": 20.279
+        },
+        {
+          "word": "so",
+          "start": 20.279,
+          "end": 20.559
+        },
+        {
+          "word": "round",
+          "start": 20.559,
+          "end": 20.859
+        },
+        {
+          "word": "that",
+          "start": 20.859,
+          "end": 21.239
+        },
+        {
+          "word": "we",
+          "start": 21.239,
+          "end": 21.379
+        },
+        {
+          "word": "now",
+          "start": 21.379,
+          "end": 21.559
+        },
+        {
+          "word": "call",
+          "start": 21.559,
+          "end": 21.859
+        },
+        {
+          "word": "it",
+          "start": 21.859,
+          "end": 22.019
+        },
+        {
+          "word": "a",
+          "start": 22.019,
+          "end": 22.179
+        },
+        {
+          "word": "dwarf",
+          "start": 22.179,
+          "end": 22.359
+        },
+        {
+          "word": "planet.",
+          "start": 22.359,
+          "end": 22.779
+        }
+      ]
+    }
+  ]
+}

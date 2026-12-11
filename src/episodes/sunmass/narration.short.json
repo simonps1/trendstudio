@@ -1,1 +1,312 @@
-{"voice":"chatterbox:calm","model":"resemble-ai/chatterbox","alignment":"whisper","lines":[]}
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That dot is Jupiter. The Sun is ninety-nine point eight percent of our whole solar system.",
+      "file": "public/voice/sunmass/hook.2bbb38ee2e37.wav",
+      "start": 0.25,
+      "duration": 5.377,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "That",
+          "start": 0.25,
+          "end": 0.45
+        },
+        {
+          "word": "dot",
+          "start": 0.45,
+          "end": 0.65
+        },
+        {
+          "word": "is",
+          "start": 0.65,
+          "end": 0.95
+        },
+        {
+          "word": "Jupiter.",
+          "start": 0.95,
+          "end": 1.17
+        },
+        {
+          "word": "The",
+          "start": 2.03,
+          "end": 2.09
+        },
+        {
+          "word": "Sun",
+          "start": 2.09,
+          "end": 2.33
+        },
+        {
+          "word": "is",
+          "start": 2.33,
+          "end": 2.75
+        },
+        {
+          "word": "ninety-nine",
+          "start": 2.75,
+          "end": 2.8
+        },
+        {
+          "word": "point",
+          "start": 2.75,
+          "end": 3.09
+        },
+        {
+          "word": "eight",
+          "start": 3.09,
+          "end": 3.73
+        },
+        {
+          "word": "percent",
+          "start": 3.73,
+          "end": 3.78
+        },
+        {
+          "word": "of",
+          "start": 4.01,
+          "end": 4.29
+        },
+        {
+          "word": "our",
+          "start": 4.29,
+          "end": 4.41
+        },
+        {
+          "word": "whole",
+          "start": 4.41,
+          "end": 4.59
+        },
+        {
+          "word": "solar",
+          "start": 4.59,
+          "end": 4.87
+        },
+        {
+          "word": "system.",
+          "start": 4.87,
+          "end": 5.37
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "text": "Every planet, moon and asteroid together makes up the last fraction of a percent.",
+      "file": "public/voice/sunmass/rest.a786ea9f9ab2.wav",
+      "start": 6.027,
+      "duration": 4.966,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Every",
+          "start": 6.027,
+          "end": 6.287
+        },
+        {
+          "word": "planet,",
+          "start": 6.287,
+          "end": 6.687
+        },
+        {
+          "word": "moon",
+          "start": 6.867,
+          "end": 7.027
+        },
+        {
+          "word": "and",
+          "start": 7.267,
+          "end": 7.447
+        },
+        {
+          "word": "asteroid",
+          "start": 7.447,
+          "end": 7.787
+        },
+        {
+          "word": "together",
+          "start": 7.787,
+          "end": 8.407
+        },
+        {
+          "word": "makes",
+          "start": 8.407,
+          "end": 8.867
+        },
+        {
+          "word": "up",
+          "start": 8.867,
+          "end": 9.107
+        },
+        {
+          "word": "the",
+          "start": 9.107,
+          "end": 9.267
+        },
+        {
+          "word": "last",
+          "start": 9.267,
+          "end": 9.447
+        },
+        {
+          "word": "fraction",
+          "start": 9.447,
+          "end": 10.047
+        },
+        {
+          "word": "of",
+          "start": 10.047,
+          "end": 10.247
+        },
+        {
+          "word": "a",
+          "start": 10.247,
+          "end": 10.307
+        },
+        {
+          "word": "percent.",
+          "start": 10.307,
+          "end": 10.687
+        }
+      ]
+    },
+    {
+      "id": "jup",
+      "text": "And most of that leftover is Jupiter alone.",
+      "file": "public/voice/sunmass/jup.cdf13b65508f.wav",
+      "start": 11.393,
+      "duration": 2.489,
+      "speed": 1,
+      "words": [
+        {
+          "word": "And",
+          "start": 11.393,
+          "end": 11.633
+        },
+        {
+          "word": "most",
+          "start": 11.633,
+          "end": 11.853
+        },
+        {
+          "word": "of",
+          "start": 11.853,
+          "end": 12.033
+        },
+        {
+          "word": "that",
+          "start": 12.033,
+          "end": 12.153
+        },
+        {
+          "word": "leftover",
+          "start": 12.153,
+          "end": 12.473
+        },
+        {
+          "word": "is",
+          "start": 12.473,
+          "end": 12.833
+        },
+        {
+          "word": "Jupiter",
+          "start": 12.833,
+          "end": 13.013
+        },
+        {
+          "word": "alone.",
+          "start": 13.013,
+          "end": 13.533
+        }
+      ]
+    },
+    {
+      "id": "earth",
+      "text": "Earth is about three millionths of the total.",
+      "file": "public/voice/sunmass/earth.501fcba61bbf.wav",
+      "start": 14.282,
+      "duration": 2.455,
+      "speed": 1,
+      "words": [
+        {
+          "word": "Earth",
+          "start": 14.282,
+          "end": 14.542
+        },
+        {
+          "word": "is",
+          "start": 14.542,
+          "end": 14.742
+        },
+        {
+          "word": "about",
+          "start": 14.742,
+          "end": 14.922
+        },
+        {
+          "word": "three",
+          "start": 14.922,
+          "end": 15.342
+        },
+        {
+          "word": "millionths",
+          "start": 15.342,
+          "end": 15.922
+        },
+        {
+          "word": "of",
+          "start": 15.922,
+          "end": 16.082
+        },
+        {
+          "word": "the",
+          "start": 16.082,
+          "end": 16.202
+        },
+        {
+          "word": "total.",
+          "start": 16.202,
+          "end": 16.442
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "We live on the crumbs.",
+      "file": "public/voice/sunmass/end.5d0e80de9e38.wav",
+      "start": 17.137,
+      "duration": 1.466,
+      "speed": 1,
+      "words": [
+        {
+          "word": "We",
+          "start": 17.137,
+          "end": 17.297
+        },
+        {
+          "word": "live",
+          "start": 17.297,
+          "end": 17.477
+        },
+        {
+          "word": "on",
+          "start": 17.477,
+          "end": 17.697
+        },
+        {
+          "word": "the",
+          "start": 17.697,
+          "end": 17.797
+        },
+        {
+          "word": "crumbs.",
+          "start": 17.797,
+          "end": 18.357
+        }
+      ]
+    }
+  ]
+}

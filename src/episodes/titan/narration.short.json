@@ -1,1 +1,417 @@
-{"voice":"chatterbox:calm","model":"resemble-ai/chatterbox","alignment":"whisper","lines":[]}
+{
+  "voice": "chatterbox:calm",
+  "model": "resemble-ai/chatterbox",
+  "alignment": "whisper",
+  "lines": [
+    {
+      "id": "hook",
+      "text": "That dot beside Saturn is a moon with rain, rivers and seas.",
+      "file": "public/voice/titan/hook.70d1c23cff5e.wav",
+      "start": 0.25,
+      "duration": 4.018,
+      "speed": 1.12,
+      "words": [
+        {
+          "word": "That",
+          "start": 0.25,
+          "end": 0.47
+        },
+        {
+          "word": "dot",
+          "start": 0.47,
+          "end": 0.69
+        },
+        {
+          "word": "beside",
+          "start": 0.69,
+          "end": 1.05
+        },
+        {
+          "word": "Saturn",
+          "start": 1.05,
+          "end": 1.37
+        },
+        {
+          "word": "is",
+          "start": 1.37,
+          "end": 1.83
+        },
+        {
+          "word": "a",
+          "start": 1.83,
+          "end": 1.97
+        },
+        {
+          "word": "moon",
+          "start": 1.97,
+          "end": 2.15
+        },
+        {
+          "word": "with",
+          "start": 2.15,
+          "end": 2.35
+        },
+        {
+          "word": "rain,",
+          "start": 2.35,
+          "end": 2.57
+        },
+        {
+          "word": "rivers",
+          "start": 2.93,
+          "end": 3.17
+        },
+        {
+          "word": "and",
+          "start": 3.51,
+          "end": 3.56
+        },
+        {
+          "word": "seas.",
+          "start": 3.55,
+          "end": 3.75
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": "It is Titan, and it is bigger than the planet Mercury.",
+      "file": "public/voice/titan/name.26d67cea6576.wav",
+      "start": 4.668,
+      "duration": 3.42,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 4.668,
+          "end": 4.788
+        },
+        {
+          "word": "is",
+          "start": 4.788,
+          "end": 4.928
+        },
+        {
+          "word": "Titan,",
+          "start": 4.928,
+          "end": 5.228
+        },
+        {
+          "word": "and",
+          "start": 5.228,
+          "end": 5.968
+        },
+        {
+          "word": "it",
+          "start": 5.968,
+          "end": 6.108
+        },
+        {
+          "word": "is",
+          "start": 6.108,
+          "end": 6.268
+        },
+        {
+          "word": "bigger",
+          "start": 6.268,
+          "end": 6.488
+        },
+        {
+          "word": "than",
+          "start": 6.488,
+          "end": 6.748
+        },
+        {
+          "word": "the",
+          "start": 6.748,
+          "end": 6.848
+        },
+        {
+          "word": "planet",
+          "start": 6.848,
+          "end": 7.168
+        },
+        {
+          "word": "Mercury.",
+          "start": 7.168,
+          "end": 7.588
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "text": "It is the only moon with a thick atmosphere, denser than Earth's.",
+      "file": "public/voice/titan/air.0a980c6d3c50.wav",
+      "start": 8.488,
+      "duration": 3.932,
+      "speed": 1,
+      "words": [
+        {
+          "word": "It",
+          "start": 8.488,
+          "end": 8.588
+        },
+        {
+          "word": "is",
+          "start": 8.588,
+          "end": 8.708
+        },
+        {
+          "word": "the",
+          "start": 8.708,
+          "end": 8.848
+        },
+        {
+          "word": "only",
+          "start": 8.848,
+          "end": 9.108
+        },
+        {
+          "word": "moon",
+          "start": 9.108,
+          "end": 9.448
+        },
+        {
+          "word": "with",
+          "start": 9.448,
+          "end": 9.688
+        },
+        {
+          "word": "a",
+          "start": 9.688,
+          "end": 9.788
+        },
+        {
+          "word": "thick",
+          "start": 9.788,
+          "end": 9.968
+        },
+        {
+          "word": "atmosphere,",
+          "start": 9.968,
+          "end": 10.508
+        },
+        {
+          "word": "denser",
+          "start": 10.508,
+          "end": 11.528
+        },
+        {
+          "word": "than",
+          "start": 11.528,
+          "end": 11.728
+        },
+        {
+          "word": "Earth's.",
+          "start": 11.728,
+          "end": 12.308
+        }
+      ]
+    },
+    {
+      "id": "seas",
+      "text": "But the rain and the seas are liquid methane, not water.",
+      "file": "public/voice/titan/seas.98dde2d53632.wav",
+      "start": 12.82,
+      "duration": 3.443,
+      "speed": 1,
+      "words": [
+        {
+          "word": "But",
+          "start": 12.82,
+          "end": 13.04
+        },
+        {
+          "word": "the",
+          "start": 13.04,
+          "end": 13.22
+        },
+        {
+          "word": "rain",
+          "start": 13.22,
+          "end": 13.44
+        },
+        {
+          "word": "and",
+          "start": 13.44,
+          "end": 13.64
+        },
+        {
+          "word": "the",
+          "start": 13.64,
+          "end": 13.74
+        },
+        {
+          "word": "seas",
+          "start": 13.74,
+          "end": 13.94
+        },
+        {
+          "word": "are",
+          "start": 13.94,
+          "end": 14.34
+        },
+        {
+          "word": "liquid",
+          "start": 14.34,
+          "end": 14.54
+        },
+        {
+          "word": "methane,",
+          "start": 14.54,
+          "end": 14.9
+        },
+        {
+          "word": "not",
+          "start": 15.54,
+          "end": 15.64
+        },
+        {
+          "word": "water.",
+          "start": 15.64,
+          "end": 15.96
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "text": "That is because the surface sits near minus one hundred and eighty degrees.",
+      "file": "public/voice/titan/cold.213ba52c138f.wav",
+      "start": 16.663,
+      "duration": 4.091,
+      "speed": 1,
+      "words": [
+        {
+          "word": "That",
+          "start": 16.663,
+          "end": 16.823
+        },
+        {
+          "word": "is",
+          "start": 16.823,
+          "end": 16.943
+        },
+        {
+          "word": "because",
+          "start": 16.943,
+          "end": 17.203
+        },
+        {
+          "word": "the",
+          "start": 17.203,
+          "end": 17.523
+        },
+        {
+          "word": "surface",
+          "start": 17.523,
+          "end": 17.883
+        },
+        {
+          "word": "sits",
+          "start": 17.883,
+          "end": 18.183
+        },
+        {
+          "word": "near",
+          "start": 18.183,
+          "end": 18.523
+        },
+        {
+          "word": "minus",
+          "start": 18.523,
+          "end": 18.573
+        },
+        {
+          "word": "one",
+          "start": 18.523,
+          "end": 18.573
+        },
+        {
+          "word": "hundred",
+          "start": 18.523,
+          "end": 18.573
+        },
+        {
+          "word": "and",
+          "start": 18.523,
+          "end": 18.573
+        },
+        {
+          "word": "eighty",
+          "start": 18.523,
+          "end": 19.663
+        },
+        {
+          "word": "degrees.",
+          "start": 19.663,
+          "end": 20.323
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "text": "And NASA is sending a flying drone there to look around.",
+      "file": "public/voice/titan/end.ae81291c5020.wav",
+      "start": 21.154,
+      "duration": 3.023,
+      "speed": 1,
+      "words": [
+        {
+          "word": "And",
+          "start": 21.154,
+          "end": 21.274
+        },
+        {
+          "word": "NASA",
+          "start": 21.274,
+          "end": 21.474
+        },
+        {
+          "word": "is",
+          "start": 21.474,
+          "end": 21.854
+        },
+        {
+          "word": "sending",
+          "start": 21.854,
+          "end": 22.114
+        },
+        {
+          "word": "a",
+          "start": 22.114,
+          "end": 22.294
+        },
+        {
+          "word": "flying",
+          "start": 22.294,
+          "end": 22.554
+        },
+        {
+          "word": "drone",
+          "start": 22.554,
+          "end": 22.874
+        },
+        {
+          "word": "there",
+          "start": 22.874,
+          "end": 23.154
+        },
+        {
+          "word": "to",
+          "start": 23.154,
+          "end": 23.354
+        },
+        {
+          "word": "look",
+          "start": 23.354,
+          "end": 23.514
+        },
+        {
+          "word": "around.",
+          "start": 23.514,
+          "end": 23.834
+        }
+      ]
+    }
+  ]
+}
